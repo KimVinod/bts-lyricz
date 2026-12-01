@@ -5813,7 +5813,7 @@ const List<Song> allSongs = [
   ),
   Song(
     name: "피 땀 눈물 (Blood Sweat & Tears)",
-    displayName: "피 땀 눈물 (BLOOD SWEAR & TEARS)",
+    displayName: "피 땀 눈물 (BLOOD SWEAT & TEARS)",
     isSolo: IsSolo(isSolo: false),
     album: "Wings",
     albumArt: "images/wings.jpg",
