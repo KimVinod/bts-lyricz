@@ -4883,6 +4883,17 @@ const List<Song> allSongs = [
     lyrics: get2Cool4SkoolPath,
   ),
   Song(
+    name: "Skit: On The Start Line",
+    displayName: "Skit: On The Start Line",
+    isSolo: IsSolo(isSolo: false),
+    album: "2 Cool 4 Skool",
+    albumArt: "images/2cool4skool.jpg",
+    lang: "kr",
+    songLink: SongLink(youtube: "https://www.youtube.com/watch?v=oPrGfPkzVZQ"),
+    releaseDate: "12 Jun 2013",
+    lyrics: get2Cool4SkoolPath,
+  ),
+  Song(
     name: "Outro: Circle Room Cypher",
     displayName: "OUTRO: CIRCLE ROOM CYPHER",
     isSolo: IsSolo(isSolo: false),
