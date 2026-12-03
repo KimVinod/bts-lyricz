@@ -6,6 +6,17 @@ const List<Song> newReleaseSongs = [
   //max 4 songs
   //recheck display name as logic is diff here
   Song(
+    name: "Love is Blind (CODE KUNST ft. Jung Kook of BTS)",
+    displayName: "Love is Blind",
+    isSolo: IsSolo(isSolo: true, soloName: "jungkook"),
+    album: null,
+    albumArt: "images/albums-solo/jungkook/jungkook-loveIsBlind.jpg",
+    lang: "eng",
+    songLink: SongLink(spotify: "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7"),
+    releaseDate: "3 Dec 2026",
+    lyrics: getJungkookLoveIsBlind,
+  ),
+  Song(
     name: "NORMAL (Korean Ver.)",
     displayName: "NORMAL",
     isSolo: IsSolo(isSolo: false),
@@ -48,17 +59,6 @@ const List<Song> newReleaseSongs = [
     songLink: SongLink(spotify: "https://open.spotify.com/album/2yUrwTLHDWBrW74Ewuw6RX"),
     releaseDate: "24 Oct 2025",
     lyrics: getHoseokSpaghetti,
-  ),
-  Song(
-    name: "SPAGHETTI (English ver.) (LE SSERAFIM ft. j-hope of BTS)",
-    displayName: "SPAGHETTI (English ver.)",
-    isSolo: IsSolo(isSolo: true, soloName: "hoseok"),
-    album: null,
-    albumArt: "images/albums-solo/jhope/jhope-spaghetti.jpg",
-    lang: "kr",
-    songLink: SongLink(spotify: "https://open.spotify.com/album/2yUrwTLHDWBrW74Ewuw6RX"),
-    releaseDate: "24 Oct 2025",
-    lyrics: getHoseokSpaghettiEng,
   ),
 ];
 
@@ -3176,6 +3176,17 @@ const List<Song> allSongs = [
     releaseDate: "7 Jun 2024",
     lyrics: getJungkookNeverLetGo,
   ),
+  Song(
+    name: "Love is Blind (CODE KUNST ft. Jung Kook of BTS)",
+    displayName: "LOVE IS BLIND",
+    isSolo: IsSolo(isSolo: true, soloName: "jungkook"),
+    album: null,
+    albumArt: "images/albums-solo/jungkook/jungkook-loveIsBlind.jpg",
+    lang: "eng",
+    songLink: SongLink(spotify: "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7"),
+    releaseDate: "3 Dec 2026",
+    lyrics: getJungkookLoveIsBlind,
+  ),
 
 
   ///uo albums
@@ -4883,6 +4894,17 @@ const List<Song> allSongs = [
     lyrics: get2Cool4SkoolPath,
   ),
   Song(
+    name: "Skit: On The Start Line",
+    displayName: "Skit: On The Start Line",
+    isSolo: IsSolo(isSolo: false),
+    album: "2 Cool 4 Skool",
+    albumArt: "images/2cool4skool.jpg",
+    lang: "kr",
+    songLink: SongLink(youtube: "https://www.youtube.com/watch?v=oPrGfPkzVZQ"),
+    releaseDate: "12 Jun 2013",
+    lyrics: get2Cool4SkoolPath,
+  ),
+  Song(
     name: "Outro: Circle Room Cypher",
     displayName: "OUTRO: CIRCLE ROOM CYPHER",
     isSolo: IsSolo(isSolo: false),
@@ -5813,7 +5835,7 @@ const List<Song> allSongs = [
   ),
   Song(
     name: "피 땀 눈물 (Blood Sweat & Tears)",
-    displayName: "피 땀 눈물 (BLOOD SWEAR & TEARS)",
+    displayName: "피 땀 눈물 (BLOOD SWEAT & TEARS)",
     isSolo: IsSolo(isSolo: false),
     album: "Wings",
     albumArt: "images/wings.jpg",

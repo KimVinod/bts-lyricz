@@ -40168,6 +40168,72 @@ const Lyrics getJungkookNeverLetGo = Lyrics(
       "Never let go\n"
       "Never let go",
 );
+const Lyrics getJungkookLoveIsBlind = Lyrics(
+  eng: "[Chorus]\n"
+      "Ah\n"
+      "(Ooh, ooh, ooh, ooh)\n"
+      "Met her in the club, told me she was from the southside, yeah\n"
+      "(Ooh, ooh, ooh, ooh)\n"
+      "Didn't catch her name, but she already know who I am\n"
+      "(Ooh, ooh, ooh, ooh, ooh)\n"
+      "The determination in her eyes is hard not to miss\n"
+      "Love is blind\n"
+      "Sometimes, love is blind\n\n"
+      "[Verse 1]\n"
+      "Dearly, beloved\n"
+      "Nine, ten, eleven shots of tequila, don't know how to feel\n"
+      "(Oh, oh, oh)\n"
+      "We don't speak the same language, but she made her intentions clear\n"
+      "(Oh, oh, oh)\n"
+      "Tell me now, is it burning up\n"
+      "Is it getting hot up in here? Ah\n"
+      "I should've stayed at home\n"
+      "'Cause now she got a voodoo on me\n\n"
+      "[Pre-Chorus]\n"
+      "Can I get a witness?\n"
+      "'Cause I'm tied up in a commitment\n"
+      "If she keep applying that pressure, I'm finished\n"
+      "I'm about ready to fall, 'all, 'all, 'all\n\n"
+      "[Chorus]\n"
+      "Ah\n"
+      "(Ooh, ooh, ooh, ooh)\n"
+      "Met her in the club, told me she was from the southside, yeah\n"
+      "(Ooh, ooh, ooh, ooh)\n"
+      "Didn't catch her name, but she already know who I am\n"
+      "(Ooh, ooh, ooh, ooh, ooh)\n"
+      "The determination in her eyes is hard not to miss\n"
+      "Love is blind\n"
+      "Sometimes, love is blind\n\n"
+      "[Verse 2]\n"
+      "Night is moving fast, but baby, move it faster\n"
+      "I'ma call my girl, went to voicemail, can't catch her\n"
+      "Think about the future, I was gonna end bad\n"
+      "If I don't leave, there's no going back\n\n"
+      "[Pre-Chorus]\n"
+      "Wake up next morning with only regrets\n"
+      "But I can't get baby up out of my head\n"
+      "Got to make a decision now\n"
+      "'Cause she got me ready to fall, 'all, 'all, fall\n\n"
+      "[Chorus]\n"
+      "Ah\n"
+      "(Oh; Ooh, ooh, ooh, ooh)\n"
+      "Met her in the club, told me she was from the southside, yeah\n"
+      "(Ooh, ooh, ooh, ooh)\n"
+      "Didn't catch her name, but she already know who I am\n"
+      "(Ooh, ooh, ooh, ooh, ooh; Oh)\n"
+      "The determination in her eyes is hard not to miss\n"
+      "Love is blind\n"
+      "Oh, sometimes, love is blind (Ah)\n\n"
+      "[Outro]\n"
+      "La-la-la-la, la-la-la\n"
+      "La, la (Love is blind)\n"
+      "La-la-la-la-la, la-la-la\n"
+      "La, la (Love is blind)\n"
+      "La-la-la-la, la-la-la (Ooh, ooh, ooh)\n"
+      "La, la (Love is blind)\n"
+      "La-la-la-la-la, la-la-la (Ooh, ooh, ooh)\n"
+      "La, la (Love is blind)\n",
+);
 
 
 ///uo albums
@@ -58232,6 +58298,14 @@ const Lyrics get2Cool4SkoolPath = Lyrics(
       "이 길에 끝에서\n"
       "니가 서있을 그곳에서\n"
       "Oh hey ya, hey ya",
+);
+const Lyrics get2Cool4SkoolSkit2 = Lyrics(
+  eng: "[Skit: RM]\n"
+      "Ah, ah. 'Trainee.' A word that defines who I am, but otherwise cannot be truly explained. It is a period of time that doesn’t belong anywhere, and even that does not mean I’m doing something at all, a period of transition. As a trainee, I’ve been asked the most offending questions from my relatives and friends, who asked me when I’ll come out, when I’ll debut. I couldn’t answer them. Because I didn’t know the answers either. I couldn’t know the answers. I came here with confidence and trust in myself, but what was waiting for me was a very different reality. Three years later I still try to find ways to prove that I’ll conquer the music industry if I debut, that I think it’ll work. And yet when the producer and my teachers scold me, I feel like I’ve become nothing else, like a vast desert is waiting for me when I turn my back from the blue ocean sitting in front of me. I spent my three years as a trainee with that feeling, a feeling like I’m in an hourglass. And now, my debut has finally drawn near. Even after I debut, a different ocean and a different desert will be waiting for me. But I am not a bit afraid. Because what has shaped me now are that ocean and that desert I once saw through. I will never forget what I saw. Because I am a trainee\n",
+  rom: "[Skit: RM]\n"
+      "A, a. 'yeonseupsaeng.' eojji bomyeon na jacheijiman mworago hyeongyonghal su eomneun geureon mal. Eodingae sokajido anko, geureotago mueongareul hago itjido aneun geureon sigi, gwadogi. Naega geu yeonseupsaeng sinbuneuro salmyeonseo gajang gonyokseureowotdeon geon, chincheokdeulgwa chingudeurui eonje naolgeonyago, debwi eonjehal geonyago, haneun geureon geu jilmundeurieotda. Naneun dabeul hal suga eopseotda. Waenyamyeon nado moreunikka. Nado geu dabeul al su eopseunikka. Jasingamgwa nae daehan hwaksineul gatgo I gose watjiman, nareul gidarideon geon jeongmal dareun hyeonsil. Ajikdo 3nyeoni jinan jigeumdo naega nagamyeon gayogyereul jeongbokaebeorigetda, hal su isseul geot gatda, ireon hwaksineul chatdagado maksang PDnimdeulgwa seonsaengnimdeulkke honnago namyeon naega jeongmal amugeotdo anin geot gateun, jeongmal meonjibakke andoen geot gateun geureon gibun. Kkok machi nae ape pureureun badaga itdagado dwireul dorabomyeon hwangnyanghan samagi nal gidarineun geot gateun geu gibun. Jeongmal geureon moraesigye gateun gibuneseo, geu gibun sogeseo naneun nae yeonseupsaeng 3nyeoneul bonaetda. Geurigo naneun jigeum debwireul apdugo itda. Nega debwireul hadeorado ama dareun badawa dareun samagi nareul gidarigo isseul geosida. Geuchiman jogeumdo duryeopji anta. Bunmyeong jigeum nareul mandeun geon jigeum naega bon badawa geu samaginikka. Jeoldae itji aneul geosida, naega bwatdeon geu badawa geu samageul. Naneun yeonseupsaenginikka.\n",
+  kr: "[Skit: RM]\n"
+      "아, 아. “연습생.” 어찌 보면 나 자체이지만 뭐라고 형용할 수 없는 그런 말. 어딘가에 속하지도 않고, 그렇다고 무언가를 하고 있지도 않은 그런 시기, 과도기. 내가 그 연습생 신분으로 살면서 가장 곤욕스러웠던 건, 친척들과 친구들의 언제 나올거냐고, 데뷔 언제할 거냐고, 하는 그런 그 질문들이었다. 나는 답을 할 수가 없었다. 왜냐면 나도 모르니까. 나도 그 답을 알 수 없으니까. 자신감과 나에 대한 확신을 갖고 이 곳에 왔지만, 나를 기다리던 건 정말 다른 현실. 아직도 3년이 지난 지금도 내가 나가면 가요계를 정복해버리겠다, 할 수 있을 것 같다, 이런 확신을 찾다가도 막상 PD님들과 선생님들께 혼나고 나면 내가 정말 아무것도 아닌 것 같은, 정말 먼지밖에 안된 것 같은 그런 기분. 꼭 마치 내 앞에 푸르른 바다가 있다가도 뒤를 돌아보면 황량한 사막이 날 기다리는 것 같은 그 기분. 정말 그런 모래시계 같은 기분에서, 그 기분 속에서 나는 내 연습생 3년을 보냈다. 그리고 나는 지금 데뷔를 앞두고 있다. 네가 데뷔를 하더라도 아마 다른 바다와 다른 사막이 나를 기다리고 있을 것이다. 그치만 조금도 두렵지 않다. 분명 지금 나를 만든 건 지금 내가 본 바다와 그 사막이니까. 절대 잊지 않을 것이다, 내가 봤던 그 바다와 그 사막을. 나는 연습생이니까.\n",
 );
 const Lyrics get2Cool4SkoolOutro = Lyrics(
   eng: "[Skit]\n"
