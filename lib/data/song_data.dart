@@ -6,6 +6,17 @@ const List<Song> newReleaseSongs = [
   //max 4 songs
   //recheck display name as logic is diff here
   Song(
+    name: "Love is Blind (CODE KUNST ft. Jung Kook of BTS)",
+    displayName: "Love is Blind",
+    isSolo: IsSolo(isSolo: true, soloName: "jungkook"),
+    album: null,
+    albumArt: "images/albums-solo/jungkook/jungkook-loveIsBlind.jpg",
+    lang: "eng",
+    songLink: SongLink(spotify: "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7"),
+    releaseDate: "3 Dec 2026",
+    lyrics: getJungkookLoveIsBlind,
+  ),
+  Song(
     name: "NORMAL (Korean Ver.)",
     displayName: "NORMAL",
     isSolo: IsSolo(isSolo: false),
@@ -48,17 +59,6 @@ const List<Song> newReleaseSongs = [
     songLink: SongLink(spotify: "https://open.spotify.com/album/2yUrwTLHDWBrW74Ewuw6RX"),
     releaseDate: "24 Oct 2025",
     lyrics: getHoseokSpaghetti,
-  ),
-  Song(
-    name: "SPAGHETTI (English ver.) (LE SSERAFIM ft. j-hope of BTS)",
-    displayName: "SPAGHETTI (English ver.)",
-    isSolo: IsSolo(isSolo: true, soloName: "hoseok"),
-    album: null,
-    albumArt: "images/albums-solo/jhope/jhope-spaghetti.jpg",
-    lang: "kr",
-    songLink: SongLink(spotify: "https://open.spotify.com/album/2yUrwTLHDWBrW74Ewuw6RX"),
-    releaseDate: "24 Oct 2025",
-    lyrics: getHoseokSpaghettiEng,
   ),
 ];
 
@@ -3175,6 +3175,17 @@ const List<Song> allSongs = [
     songLink: SongLink(spotify: "https://open.spotify.com/track/2nRMW95dnOILirpjbksLTs"),
     releaseDate: "7 Jun 2024",
     lyrics: getJungkookNeverLetGo,
+  ),
+  Song(
+    name: "Love is Blind (CODE KUNST ft. Jung Kook of BTS)",
+    displayName: "LOVE IS BLIND",
+    isSolo: IsSolo(isSolo: true, soloName: "jungkook"),
+    album: null,
+    albumArt: "images/albums-solo/jungkook/jungkook-loveIsBlind.jpg",
+    lang: "eng",
+    songLink: SongLink(spotify: "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7"),
+    releaseDate: "3 Dec 2026",
+    lyrics: getJungkookLoveIsBlind,
   ),
 
 
